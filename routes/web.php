@@ -166,7 +166,3 @@ Route::middleware(['auth', DosenMiddleware::class])->prefix('dosen')->name('dose
 
 //=======================NOTIFIKASI======================
 
-// ============ WELCOME PAGE ============
-Route::get('/', function () {
-    return view('welcome');
-});
